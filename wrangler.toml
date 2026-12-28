@@ -1,0 +1,7 @@
+name = "trendy-nation"
+pages_build_output_dir = "."
+compatibility_date = "2025-04-01"
+[[d1_databases]]
+binding = "DB"
+database_name = "trendy-nation-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
